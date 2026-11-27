@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-admin 提供技术支持
+ * Powered by Fantastic-admin
+ * https://fantastic-admin.hurui.me
+ */
+  
+import{Mn as e,Ri as t,Xi as n,_a as r,br as i,ea as a,fi as o,hi as s,l as c,un as l,v as u,vi as d,xi as f,y as p,yi as m}from"./index-DvWnSlvN.js";import{t as h}from"./fixed-bar-Cuqe7HAv.js";import{t as g}from"./page-header-CMbmtUY8.js";import{t as _}from"./DetailForm-rQy9H4IR.js";var v={class:`max-w-4xl w-full`},y=f({name:`PagesExampleManagerDetail`,__name:`detail`,setup(f){let y=u(),b=p(),x=n(`formRef`);function S(){x.value?.submit().then(e=>{e&&(c.emit(`get-data-list`),C())})}function C(){b.back({name:`pagesExampleGeneralManagerList`})}return(n,c)=>{let u=i,f=e,p=g,b=h,w=l;return t(),s(`div`,null,[m(b,{position:`top`,class:`p-0`},{default:a(()=>[m(p,{title:r(y).name===`routerName`?`新增管理员`:`编辑管理员`,class:`mb-0 border-b-none`},{default:a(()=>[m(f,{variant:`outline`,size:`sm`,class:`rounded-full`,onClick:C},{default:a(()=>[m(u,{name:`i-ep:arrow-left`}),c[0]||(c[0]=d(` 返回 `,-1))]),_:1})]),_:1},8,[`title`])]),_:1}),m(w,null,{default:a(()=>[o(`div`,v,[m(_,{id:r(y).params.id,ref_key:`formRef`,ref:x},null,8,[`id`])])]),_:1}),m(b,{position:`bottom`,class:`flex-center gap-4`},{default:a(()=>[m(f,{onClick:S},{default:a(()=>[...c[1]||(c[1]=[d(` 提交 `,-1)])]),_:1}),m(f,{variant:`outline`,onClick:C},{default:a(()=>[...c[2]||(c[2]=[d(` 取消 `,-1)])]),_:1})]),_:1})])}}});export{y as default};

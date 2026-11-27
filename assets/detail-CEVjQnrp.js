@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-admin 提供技术支持
+ * Powered by Fantastic-admin
+ * https://fantastic-admin.hurui.me
+ */
+  
+import{Fi as e,Ii as t,Mn as n,Ri as r,Xi as i,_a as a,br as o,ea as s,fi as c,hi as l,l as u,un as d,v as f,vi as p,xi as m,y as h,yi as g}from"./index-DvWnSlvN.js";import{t as _}from"./fixed-bar-Cuqe7HAv.js";import{t as v}from"./page-header-CMbmtUY8.js";import{t as y}from"./DetailForm-eeu075P2.js";import{t as b}from"./page-CeOpwK3n.js";var x={class:`max-w-4xl w-full`},S=m({name:`PagesExampleFormModeDetail`,__name:`detail`,setup(m){let S=f(),C=h(),w=b();e(()=>{w.setCustomTitle(S.params.id?`编辑`:`新增`)}),t(()=>{w.resetCustomTitle()});let T=i(`formRef`);function E(){T.value?.submit().then(e=>{e&&(u.emit(`get-data-list`),D())})}function D(){C.back({name:`standardModuleExampleList`})}return(e,t)=>{let i=o,u=n,f=v,m=_,h=d;return r(),l(`div`,null,[g(m,{position:`top`,class:`p-0`},{default:s(()=>[g(f,{title:a(S).params.id?`编辑标准模块`:`新增标准模块`,class:`mb-0 border-b-none`},{default:s(()=>[g(u,{variant:`outline`,size:`sm`,class:`rounded-full`,onClick:D},{default:s(()=>[g(i,{name:`i-ep:arrow-left`}),t[0]||(t[0]=p(` 返回 `,-1))]),_:1})]),_:1},8,[`title`])]),_:1}),g(h,null,{default:s(()=>[c(`div`,x,[g(y,{id:a(S).params.id,ref_key:`formRef`,ref:T},null,8,[`id`])])]),_:1}),g(m,{position:`bottom`,class:`flex-center gap-4`},{default:s(()=>[g(u,{onClick:E},{default:s(()=>[...t[1]||(t[1]=[p(` 提交 `,-1)])]),_:1}),g(u,{variant:`outline`,onClick:D},{default:s(()=>[...t[2]||(t[2]=[p(` 取消 `,-1)])]),_:1})]),_:1})])}}});export{S as default};

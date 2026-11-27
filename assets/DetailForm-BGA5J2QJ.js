@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-admin 提供技术支持
+ * Powered by Fantastic-admin
+ * https://fantastic-admin.hurui.me
+ */
+  
+import{Fi as e,Ri as t,S as n,Ta as r,Ui as i,Xi as a,Yt as o,ea as s,hi as c,la as l,pn as u,ta as d,vn as f,xi as p,yi as m,yn as h}from"./index-DvWnSlvN.js";var g={list:e=>n.get(`job/list`,{params:e,fake:!0}),detail:e=>n.get(`job/detail`,{params:e,fake:!0}),create:e=>n.post(`job/create`,e,{fake:!0}),edit:e=>n.post(`job/edit`,e,{fake:!0}),delete:e=>n.post(`job/delete`,{id:e},{fake:!0})},_=p({__name:`index`,props:{id:{default:``},departmentId:{default:``}},setup(n,{expose:r}){let p=n,_=l(!1),v=a(`formRef`),y=l({id:p.id,department_id:p.departmentId,title:``}),b={title(e){return e.trim()?!0:`请输入职位名称`}};e(()=>{y.value.id!==``&&x()});function x(){_.value=!0,g.detail({department_id:y.value.department_id,id:y.value.id}).then(e=>{_.value=!1,y.value.title=e.data.title}).catch(()=>{_.value=!1})}async function S(){return(await v.value?.validate())?.valid?(y.value.id===``?(await g.create(y.value),o().success(`模拟新增成功`)):(await g.edit(y.value),o().success(`模拟编辑成功`)),!0):!1}return r({submit:S}),(e,n)=>{let r=u,a=h,o=f,l=i(`loading`);return d((t(),c(`div`,null,[m(o,{ref_key:`formRef`,ref:v,model:y.value,"validation-schema":b,"label-placement":`right`,"label-width":120},{default:s(()=>[m(a,{name:`title`,label:`职位`,required:``},{default:s(()=>[m(r,{placeholder:`请输入职位名称`,class:`w-full`})]),_:1})]),_:1},8,[`model`])])),[[l,_.value]])}}}),v=r({default:()=>y}),y=_;export{v as n,g as r,y as t};

@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-admin 提供技术支持
+ * Powered by Fantastic-admin
+ * https://fantastic-admin.hurui.me
+ */
+  
+import{Fi as e,Ri as t,S as n,Ta as r,Ui as i,Xi as a,Yt as o,_a as s,ea as c,hi as l,la as u,pn as d,ta as f,vn as p,xi as m,yi as h,yn as g}from"./index-DvWnSlvN.js";var _={list:e=>n.get(`standard_module/list`,{params:e,fake:!0}),detail:e=>n.get(`standard_module/detail`,{params:{id:e},fake:!0}),create:e=>n.post(`standard_module/create`,e,{fake:!0}),edit:e=>n.post(`standard_module/edit`,e,{fake:!0}),delete:e=>n.post(`standard_module/delete`,{id:e},{fake:!0})},v=m({__name:`index`,props:{id:{default:``}},setup(n,{expose:r}){let m=n,v=u(!1),y=a(`formRef`),b=u({id:m.id,title:``}),x={title(e){return e?!0:`请输入标题`}};e(()=>{b.value.id!==``&&S()});function S(){v.value=!0,_.detail(b.value.id).then(e=>{v.value=!1,b.value.title=e.data.title}).catch(()=>{v.value=!1})}async function C(){return(await y.value?.validate())?.valid?(b.value.id===``?(await _.create(b.value),o().success(`新增成功`)):(await _.edit(b.value),o().success(`编辑成功`)),!0):!1}return r({submit:C}),(e,n)=>{let r=d,a=g,o=p,u=i(`loading`);return f((t(),l(`div`,null,[h(o,{ref_key:`formRef`,ref:y,model:s(b),"validation-schema":x,"label-placement":`right`,"label-width":120},{default:c(()=>[h(a,{name:`title`,label:`标题`,required:``},{default:c(()=>[h(r,{placeholder:`请输入标题`,class:`w-full`})]),_:1})]),_:1},8,[`model`])])),[[u,s(v)]])}}}),y=r({default:()=>b}),b=v;export{y as n,_ as r,b as t};

@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-admin 提供技术支持
+ * Powered by Fantastic-admin
+ * https://fantastic-admin.hurui.me
+ */
+  
+import{Mn as e,Ri as t,_a as n,aa as r,ea as i,fi as a,hi as o,la as s,pn as c,qr as l,un as u,vi as d,xa as f,xi as p,yi as m}from"./index-DvWnSlvN.js";import{t as h}from"./page-header-CMbmtUY8.js";import{t as g}from"./page-CeOpwK3n.js";var _=p({name:`FeatureExampleReload`,__name:`reload`,setup(p){let{t:_}=l(),v=g(),y=s(``);function b(){v.reload()}return(s,l)=>{let p=h,g=c,v=e,x=u;return t(),o(`div`,null,[m(p,{title:n(_)(`route.feature.reload`),description:n(_)(`description`)},null,8,[`title`,`description`]),m(x,{"main-class":`space-y-2`},{default:i(()=>[a(`p`,null,f(n(_)(`intro`)),1),m(g,{modelValue:n(y),"onUpdate:modelValue":l[0]||(l[0]=e=>r(y)?y.value=e:null)},null,8,[`modelValue`]),m(v,{onClick:b},{default:i(()=>[d(f(n(_)(`reload`)),1)]),_:1})]),_:1})])}}});function v(e){let t=e;t.__i18n=t.__i18n||[],t.__i18n.push({locale:``,resource:{"zh-cn":{description:{t:0,b:{t:2,i:[{t:3}],s:`手动刷新当前页面`}},intro:{t:0,b:{t:2,i:[{t:3}],s:`该特性无视页面保活，意味着即便当前页面开启了页面保活，手动刷新也会强制清除当前页面内的组件和数据的状态。`}},reload:{t:0,b:{t:2,i:[{t:3}],s:`刷新`}}},"zh-tw":{description:{t:0,b:{t:2,i:[{t:3}],s:`手動刷新當前頁面`}},intro:{t:0,b:{t:2,i:[{t:3}],s:`该特性无视页面保活，意味着即便当前页面开启了页面保活，手动刷新也会强制清除当前页面内的组件和数据的状态。`}},reload:{t:0,b:{t:2,i:[{t:3}],s:`刷新`}}},en:{description:{t:0,b:{t:2,i:[{t:3}],s:`Manually refresh the current page`}},intro:{t:0,b:{t:2,i:[{t:3}],s:`This feature ignores page keep-alive, meaning that even if the current page has page keep-alive enabled, manual refresh will force clear the state of the components and data within the current page.`}},reload:{t:0,b:{t:2,i:[{t:3}],s:`Refresh`}}}}})}typeof v==`function`&&v(_);var y=_;export{y as default};

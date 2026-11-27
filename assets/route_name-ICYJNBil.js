@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-admin 提供技术支持
+ * Powered by Fantastic-admin
+ * https://fantastic-admin.hurui.me
+ */
+  
+import{Mn as e,Ri as t,_a as n,ea as r,hi as i,qr as a,un as o,vi as s,xa as c,xi as l,y as u,yi as d}from"./index-DvWnSlvN.js";import{t as f}from"./page-header-CMbmtUY8.js";var p=l({__name:`index`,setup(l){let{t:p}=a(),m=u();function h(e){m.push({name:`tabbarExampleMergeRouteNameDetail`,params:{id:e}})}return(a,l)=>{let u=f,m=e,g=o;return t(),i(`div`,null,[d(u,{title:n(p)(`route.tabbar.merge`),description:n(p)(`description`)},null,8,[`title`,`description`]),d(g,{"main-class":`flex gap-2`},{default:r(()=>[d(m,{onClick:l[0]||(l[0]=e=>h(1))},{default:r(()=>[s(c(n(p)(`button1`)),1)]),_:1}),d(m,{onClick:l[1]||(l[1]=e=>h(2))},{default:r(()=>[s(c(n(p)(`button2`)),1)]),_:1})]),_:1})])}}});function m(e){let t=e;t.__i18n=t.__i18n||[],t.__i18n.push({locale:``,resource:{"zh-cn":{description:{t:0,b:{t:2,i:[{t:3}],s:`基于「路由名称」合并标签页`}},button1:{t:0,b:{t:2,i:[{t:3}],s:`打开详情页1`}},button2:{t:0,b:{t:2,i:[{t:3}],s:`打开详情页2`}}},"zh-tw":{description:{t:0,b:{t:2,i:[{t:3}],s:`基於「路由名稱」合併標籤頁`}},button1:{t:0,b:{t:2,i:[{t:3}],s:`開啟詳情頁1`}},button2:{t:0,b:{t:2,i:[{t:3}],s:`開啟詳情頁2`}}},en:{description:{t:0,b:{t:2,i:[{t:3}],s:`Based on the "route name" merge tabbar`}},button1:{t:0,b:{t:2,i:[{t:3}],s:`Open Detail Page 1`}},button2:{t:0,b:{t:2,i:[{t:3}],s:`Open Detail Page 2`}}}}})}typeof m==`function`&&m(p);var h=p;export{h as default};

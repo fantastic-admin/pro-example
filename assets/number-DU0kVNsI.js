@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-admin 提供技术支持
+ * Powered by Fantastic-admin
+ * https://fantastic-admin.hurui.me
+ */
+  
+import{Mn as e,Nn as t,Ri as n,_a as r,br as i,ea as a,g as o,hi as s,qr as c,un as l,xi as u,yi as d}from"./index-DvWnSlvN.js";import{t as f}from"./page-header-CMbmtUY8.js";var p=u({__name:`number`,setup(u){let{t:p}=c(),m=o();function h(){m.setNumber(m.number+1)}function g(){m.setNumber(m.number-1)}return(o,c)=>{let u=f,_=i,v=e,y=t,b=l;return n(),s(`div`,null,[d(u,{title:r(p)(`route.menuBadge.number`),description:r(p)(`description`)},null,8,[`title`,`description`]),d(b,{title:r(p)(`intro`)},{default:a(()=>[d(y,null,{default:a(()=>[d(v,{variant:`outline`,disabled:r(m).number>=10,onClick:h},{default:a(()=>[d(_,{name:`i-ep:plus`})]),_:1},8,[`disabled`]),d(v,{variant:`outline`,disabled:r(m).number<=0,onClick:g},{default:a(()=>[d(_,{name:`i-ep:minus`})]),_:1},8,[`disabled`])]),_:1})]),_:1},8,[`title`])])}}});function m(e){let t=e;t.__i18n=t.__i18n||[],t.__i18n.push({locale:``,resource:{"zh-cn":{description:{t:0,b:{t:2,i:[{t:3}],s:`基于 Pinia 实现动态设置`}},intro:{t:0,b:{t:2,i:[{t:3}],s:`控制数字展示长度，避免导航标记覆盖导航标题，为 0 时则隐藏`}}},"zh-tw":{description:{t:0,b:{t:2,i:[{t:3}],s:`基于 Pinia 實現動態設置`}},intro:{t:0,b:{t:2,i:[{t:3}],s:`控制數字展示長度，避免導航標記覆蓋導航標題，為 0 時則隱藏`}}},en:{description:{t:0,b:{t:2,i:[{t:3}],s:`Dynamic setting based on Pinia`}},intro:{t:0,b:{t:2,i:[{t:3}],s:`Control the number of digits displayed to avoid navigation marks covering navigation titles, and hide when it is 0`}}}}})}typeof m==`function`&&m(p);var h=p;export{h as default};

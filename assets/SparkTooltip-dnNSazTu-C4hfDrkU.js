@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-admin 提供技术支持
+ * Powered by Fantastic-admin
+ * https://fantastic-admin.hurui.me
+ */
+  
+import{At as e,Ct as t,o as n}from"./vue-data-ui-BBIBwc7j.js";import{Ai as r,Fi as i,Qi as a,Ri as o,Vi as s,ba as c,di as l,hi as u,la as d,pa as f}from"./index-DvWnSlvN.js";var p=n({__name:`SparkTooltip`,props:{svgRef:{type:Object},x:{type:Number,required:!0},y:{type:Number,required:!0},prevX:{type:Number,required:!0},prevY:{type:Number,required:!0},offsetY:{type:Number,default:0},background:{type:String},backgroundOpacity:{type:Number,default:100},borderRadius:{type:Number,default:2},borderWidth:{type:Number,default:0},borderColor:{type:String,default:`#FFFFFF`},color:{type:String},fontSize:{type:Number}},setup(n){let p=n,m=f(p.svgRef),h=d(null),g=d(0),_=d(0),v=d(!1),y=l(()=>e(p.background,p.backgroundOpacity)),b=async()=>{if(!m.value||!h.value)return;let e=t({svgElement:m.value,element:h.value,x:p.x,y:p.y,offsetY:p.offsetY}),n=t({svgElement:m.value,element:h.value,x:p.prevX,y:p.prevY,offsetY:p.offsetY});e&&n&&(v.value=!1,g.value=n.top,_.value=n.left,await r(),setTimeout(()=>{v.value=!0,g.value=e.top,_.value=e.left},50))};return i(b),a(()=>[p.x,p.y,p.prevX,p.prevY],()=>b(),{immediate:!0}),(e,t)=>(o(),u(`div`,{ref_key:`tooltipRef`,ref:h,class:`vue-data-ui-spark-tooltip`,style:c({position:`fixed`,top:`${g.value}px`,left:`${_.value}px`,pointerEvents:`none`,background:y.value,color:p.color,fontSize:`${p.fontSize}px`,borderRadius:`${p.borderRadius}px`,border:`${p.borderWidth}px solid ${p.borderColor}`,transition:v.value?`top 0.3s ease-out, left 0.3s ease-out`:`none`})},[s(e.$slots,`default`,{},void 0,!0)],4))}},[[`__scopeId`,`data-v-57d870b0`]]);export{p as default};

@@ -1,0 +1,8 @@
+
+/**
+ * 由 Fantastic-admin 提供技术支持
+ * Powered by Fantastic-admin
+ * https://fantastic-admin.hurui.me
+ */
+  
+import{Mn as e,Nn as t,Ri as n,_a as r,ea as i,g as a,hi as o,qr as s,un as c,vi as l,xi as u,yi as d}from"./index-DvWnSlvN.js";import{t as f}from"./page-header-CMbmtUY8.js";var p=u({__name:`variant`,setup(u){let{t:p}=s(),m=a();function h(e){m.setVariant(e)}return(a,s)=>{let u=f,g=e,_=t,v=c;return n(),o(`div`,null,[d(u,{title:r(p)(`route.menuBadge.variant`),description:r(p)(`description`)},null,8,[`title`,`description`]),d(v,null,{default:i(()=>[d(_,null,{default:i(()=>[d(g,{variant:r(m).variant==="default"?`default`:`outline`,onClick:s[0]||(s[0]=e=>h(`default`))},{default:i(()=>[...s[3]||(s[3]=[l(` default `,-1)])]),_:1},8,[`variant`]),d(g,{variant:r(m).variant===`secondary`?`default`:`outline`,onClick:s[1]||(s[1]=e=>h(`secondary`))},{default:i(()=>[...s[4]||(s[4]=[l(` secondary `,-1)])]),_:1},8,[`variant`]),d(g,{variant:r(m).variant===`destructive`?`default`:`outline`,onClick:s[2]||(s[2]=e=>h(`destructive`))},{default:i(()=>[...s[5]||(s[5]=[l(` destructive `,-1)])]),_:1},8,[`variant`])]),_:1})]),_:1})])}}});function m(e){let t=e;t.__i18n=t.__i18n||[],t.__i18n.push({locale:``,resource:{"zh-cn":{description:{t:0,b:{t:2,i:[{t:3}],s:`基于 Pinia 实现动态设置`}}},"zh-tw":{description:{t:0,b:{t:2,i:[{t:3}],s:`基于 Pinia 實現動態設置`}}},en:{description:{t:0,b:{t:2,i:[{t:3}],s:`Dynamic setting based on Pinia`}}}}})}typeof m==`function`&&m(p);var h=p;export{h as default};
